@@ -7,7 +7,7 @@ import java.util.Date
 import java.util.Locale
 
 object AppConstants {
-    const val PRIVACY_POLICY_URL = "https://sktkhan.github.io/pocket-ledger/privacy-policy.html"
+    const val PRIVACY_POLICY_URL = "https://sktkhan.github.io/PocketLedger/privacy-policy.html"
     const val DEVELOPER_NAME = "Akhtar Ali"
     const val CONTACT_EMAIL = "wafersale@gmail.com"
 

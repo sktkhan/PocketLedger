@@ -1,0 +1,6 @@
+{
+  "name": "PocketLedger",
+  "description": "100% offline personal expense, income, credit/debt party ledger, and monthly budget manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

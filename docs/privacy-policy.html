@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PocketLedger</title>
+  <style>
+    :root {
+      --bg: #f6faf8;
+      --card: #ffffff;
+      --primary: #065f46;
+      --primary-soft: #d1fae5;
+      --text: #101815;
+      --muted: #4b5d55;
+      --border: #d8e5de;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b120f;
+        --card: #111a16;
+        --primary: #34d399;
+        --primary-soft: #064e3b;
+        --text: #e3ece7;
+        --muted: #a5b8af;
+        --border: #25362e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, #064e3b, #0f766e);
+      color: #ffffff;
+      padding: 28px 24px;
+      border-radius: 18px;
+      margin-bottom: 24px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.85rem;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.95rem;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 12px;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 1.12rem;
+      color: var(--primary);
+    }
+    p, li {
+      margin: 0 0 10px;
+      color: var(--text);
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>PocketLedger Privacy Policy</h1>
+      <p>Package ID: <strong>com.smarttools.pocketledger</strong> &bull; Developer: <strong>Akhtar Ali</strong></p>
+      <span class="badge">Effective Date: December 3, 2026</span>
+    </header>
+
+    <section>
+      <h2>1. Overview &amp; 100% Offline Local Storage</h2>
+      <p>
+        PocketLedger is designed as a 100% offline personal expense, income, credit/debt ledger, and monthly budget application.
+        All financial records you create—including transactions, party names, ledger entries, category budgets, and display preferences—are stored exclusively on your device using Android Room Database and Preferences DataStore.
+      </p>
+      <p>
+        <strong>Zero Developer Server Collection:</strong> The developer does not operate backend servers or cloud databases for PocketLedger and never collects, views, sells, or transmits your financial records.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. User-Initiated Exports &amp; Backups</h2>
+      <p>
+        PocketLedger lets you export your data to CSV, generate monthly or party PDF statements, and create or restore full JSON backups.
+        These operations use Android's Storage Access Framework (<code>CreateDocument</code> and <code>OpenDocument</code>), meaning you explicitly select the file location and PocketLedger never requests broad external storage permissions.
+      </p>
+      <p>
+        If you choose to share a party ledger text summary using the Android Share Sheet, the summary is sent only to the app you select.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Permissions</h2>
+      <ul>
+        <li><strong>INTERNET &amp; ACCESS_NETWORK_STATE:</strong> Used solely to request and display Google AdMob advertisements and manage Google User Messaging Platform (UMP) consent when a network connection is available.</li>
+        <li><strong>No Sensitive Permissions:</strong> PocketLedger does not request access to your device contacts (<code>READ_CONTACTS</code>), external storage, location, camera, microphone, or installed packages.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Advertising &amp; Consent (Google AdMob + UMP)</h2>
+      <p>
+        PocketLedger uses Google AdMob to display banner and occasional interstitial ads. Before requesting ads, PocketLedger initializes Google's User Messaging Platform (UMP) SDK to present any legally required privacy and consent notices (such as in the EEA/UK or applicable regions) and to honor your consent preferences.
+      </p>
+      <p>
+        When ads are requested over the internet, Google AdMob may process device identifiers (such as the Android Advertising ID), IP address, and basic ad interaction signals in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Children's Privacy</h2>
+      <p>
+        PocketLedger is a general-audience personal finance utility and is not directed at children under the age of 13. We do not knowingly collect personal information from children.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be published at this URL and reflected inside the app's offline Privacy Policy screen.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Contact Information</h2>
+      <p>
+        If you have any questions or privacy requests regarding PocketLedger, please contact the developer:
+      </p>
+      <p>
+        <strong>Developer:</strong> Akhtar Ali<br />
+        <strong>Email:</strong> <a href="mailto:wafersale@gmail.com">wafersale@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      PocketLedger (com.smarttools.pocketledger) &bull; &copy; 2026 Akhtar Ali
+    </footer>
+  </div>
+</body>
+</html>

@@ -73,6 +73,9 @@ android {
     compose = true
     buildConfig = true
   }
+  composeCompiler {
+    includeComposeMappingFile.set(false)
+  }
   testOptions { unitTests { isIncludeAndroidResources = true } }
   dependenciesInfo {
     includeInApk = false
